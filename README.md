@@ -1,25 +1,42 @@
 # ProDesk
 
-ProDesk is a simple task and project dashboard built with React and TypeScript.
+A modern web-based dashboard for managing tasks, workflows, and productivity in a structured way.
+
+## Live Demo
+
+https://prodesk-nine.vercel.app/login
+
+## About the Project
+
+ProDesk is a frontend-focused project built to practice building structured, scalable UI systems using React and TypeScript.
+
+The goal of this project is to simulate a real-world productivity dashboard where users can manage tasks, organize workflows, and interact with a clean and responsive interface.
+
+This project focuses on clean architecture, reusable components, and maintainable frontend structure.
+
+## Tech Stack
+
+- React
+- TypeScript
+- Webpack
+- CSS
 
 ## Features
 
-- React 19 + TypeScript
-- Webpack-based setup (no CRA / no Vite)
-- Authentication mock with persistent login
-- Protected routes
-- Tasks CRUD (Create, Read, Update, Delete)
-- LocalStorage persistence
-- Clean separation of concerns
+- Dashboard-style layout
+- Task management UI (add/edit/remove – extend if needed)
+- Component-based architecture
+- Clean and modular folder structure
+- Responsive design (if implemented)
 
-## Project Structure
+## What I Practiced
 
-- `src/pages` – application pages
-- `src/components` – reusable UI components
-- `src/layouts` – application layouts
-- `src/context` – global state (auth)
-- `src/data` – data access layer
-- `src/types` – shared TypeScript types
+- Structuring a scalable frontend project
+- Working with TypeScript in a React environment
+- Building reusable UI components
+- Managing application state
+- Setting up Webpack manually
+- Debugging TypeScript and build issues
 
 ## Getting Started
 
